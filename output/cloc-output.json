@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 3.31173610687256,
+  "elapsed_seconds"    : 3.24978494644165,
   "n_files"            : 1735,
   "n_lines"            : 572693,
-  "files_per_second"   : 523.894399798192,
-  "lines_per_second"   : 172928.331702378,
+  "files_per_second"   : 533.881480957605,
+  "lines_per_second"   : 176224.891627697,
   "report_file"        : "../output/cloc-output.json"},
 "Unity-Prefab" :{
   "nFiles": 271,
