@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 3.33366298675537,
-  "n_files"            : 1735,
-  "n_lines"            : 572693,
-  "files_per_second"   : 520.448529708356,
-  "lines_per_second"   : 171790.910561538,
+  "elapsed_seconds"    : 3.25973105430603,
+  "n_files"            : 1738,
+  "n_lines"            : 572673,
+  "files_per_second"   : 533.172820409261,
+  "lines_per_second"   : 175681.057872401,
   "report_file"        : "../output/cloc-output.json"},
 "Unity-Prefab" :{
   "nFiles": 271,
@@ -13,10 +13,10 @@
   "comment": 0,
   "code": 359748},
 "TypeScript" :{
-  "nFiles": 291,
-  "blank": 2971,
-  "comment": 402,
-  "code": 38426},
+  "nFiles": 294,
+  "blank": 2969,
+  "comment": 422,
+  "code": 38388},
 "Java" :{
   "nFiles": 319,
   "blank": 6140,
@@ -68,7 +68,7 @@
   "comment": 113,
   "code": 1020},
 "SUM": {
-  "blank": 27151,
-  "comment": 23902,
-  "code": 521640,
-  "nFiles": 1735} }
+  "blank": 27149,
+  "comment": 23922,
+  "code": 521602,
+  "nFiles": 1738} }
